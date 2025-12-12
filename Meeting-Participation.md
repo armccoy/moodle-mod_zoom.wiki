@@ -64,24 +64,24 @@ For participants without internet or video:
 
 ### Etiquette and Best Practices
 
-**Do**:
-- ✓ Arrive 5 minutes early
-- ✓ Mute microphone when not speaking (reduces background noise)
-- ✓ Position camera at eye level
-- ✓ Use good lighting (face visible and clear)
-- ✓ Minimize distractions (turn off notifications)
-- ✓ Use professional backdrop or blurred background
-- ✓ Raise hand (button in Moodle interface) to speak
-- ✓ Pay attention and engage
+**Do**:<br>
+✓ Arrive 5 minutes early<br>
+✓ Mute microphone when not speaking (reduces background noise)<br>
+✓ Position camera at eye level<br>
+✓ Use good lighting (face visible and clear)<br>
+✓ Minimize distractions (turn off notifications)<br>
+✓ Use professional backdrop or blurred background<br>
+✓ Raise hand (button in Moodle interface) to speak<br>
+✓ Pay attention and engage
 
-**Don't**:
-- ✗ Join while driving or multitasking
-- ✗ Leave camera/mic enabled without permission
-- ✗ Record meeting without instructor permission
-- ✗ Share meeting link with people not enrolled
-- ✗ Use distracting backgrounds
-- ✗ Use inappropriate language or gestures
-- ✗ Leave abruptly without goodbye
+**Don't**:<br>
+✗ Join while driving or multitasking<br>
+✗ Leave camera/mic enabled without permission<br>
+✗ Record meeting without instructor permission<br>
+✗ Share meeting link with people not enrolled<br>
+✗ Use distracting backgrounds<br>
+✗ Use inappropriate language or gestures<br>
+✗ Leave abruptly without goodbye
 
 ---
 
@@ -89,15 +89,15 @@ For participants without internet or video:
 
 Your Zoom window will show controls (usually at bottom):
 
-| Control | Function |
-|---------|----------|
-| Microphone icon | Mute/unmute your microphone |
-| Video icon | Turn camera on/off |
-| Share Screen | Share your screen with everyone |
-| Chat | Send text messages to instructor/class |
-| Participants | See who's in the meeting |
-| Raise Hand | Signal you want to speak |
-| Record (if enabled) | Locally record the meeting |
-| Leave | Exit the meeting |
+| Control             | Function                               |
+|---------------------|----------------------------------------|
+| Microphone icon     | Mute/unmute your microphone            |
+| Video icon          | Turn camera on/off                     |
+| Share Screen        | Share your screen with everyone        |
+| Chat                | Send text messages to instructor/class |
+| Participants        | See who's in the meeting               |
+| Raise Hand          | Signal you want to speak               |
+| Record (if enabled) | Locally record the meeting             |
+| Leave               | Exit the meeting                       |
 
 **Note**: Some controls may be disabled by instructor (e.g., can't unmute if muted by all).
