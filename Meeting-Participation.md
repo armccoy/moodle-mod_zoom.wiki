@@ -2,19 +2,7 @@
 
 ### Technical Requirements
 
-**Hardware**:
-- Computer, tablet, or smartphone
-- Webcam and microphone (or headphones + mic)
-- Stable internet connection (5+ Mbps recommended)
-
-**Software**:
-- Modern web browser (Chrome, Firefox, Safari, Edge)
-- OR Zoom desktop/mobile app (optional but recommended)
-
-**Environment**:
-- Quiet space free from distractions
-- Professional background (if video enabled)
-- Good lighting for video
+[Zoom system requirements: Windows, macOS, Linux](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060748)
 
 ---
 
