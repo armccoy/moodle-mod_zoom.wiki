@@ -3,12 +3,11 @@
 ### Running Grunt Tasks
 
 When adding, modifying, or removing JavaScript in mod_zoom, you will need to run Moodle's included Grunt tasks to prevent
-the automated checks from failing. Here are the steps:
+the automated checks from failing.
+
 1. If you haven't yet, download the version of Moodle you want to build against.
 2. If you haven't yet, add the plugin to the appropriate directory in Moodle, such as `mod/zoom`.
-3. Make sure you are using the correct version of Node.js by running `nvm use`.
-4. Make sure you are using the current version of the node modules by running `npm install`.
-5. Rebuild the JavaScript files using `npx grunt amd --max-lint-warnings=0`.
+3. In the Moodle root directory, follow the steps outlined in the [NodeJS and Grunt](https://moodledev.io/general/development/tools/nodejs) Moodle docs.
 
 ---
 
