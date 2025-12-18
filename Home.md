@@ -1,8 +1,8 @@
 # Complete Technical Manual: Zoom Plugin for Moodle
 
 **Plugin**: ncstate-delta/moodle-mod_zoom  
-**Version**: 5.4.4+  
-**Date**: November 2025  
+**Version**: 5.4.5+  
+**Date**: December 2025  
 **Language**: English (with technical terms in English)
 
 ---
