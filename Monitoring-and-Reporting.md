@@ -7,16 +7,26 @@
 Or: Course > Zoom Activity > **Report** tab (instructor view)
 
 **Data Displayed**:
-| Field | Description |
-|-------|-------------|
-| Participant Name | From Zoom registrant or input |
-| Email | From Zoom registrant data |
-| Join Time | When participant entered (HH:MM) |
-| Leave Time | When participant exited (HH:MM) |
-| Duration | Total time in meeting (minutes) |
-| Client Type | web, android, iphone, windows, mac, etc. |
-| IP Address | Network IP address |
-| Recording Status | Recorded or not recorded |
+
+| Field            | Description                              |
+|------------------|------------------------------------------|
+| Participant Name | From Zoom registrant or input            |
+| Email            | From Zoom registrant data                |
+| Join Time        | When participant entered (HH:MM)         |
+| Leave Time       | When participant exited (HH:MM)          |
+| Duration         | Total time in meeting (minutes)          |
+| Client Type      | web, android, iphone, windows, mac, etc. |
+| IP Address       | Network IP address                       |
+| Recording Status | Recorded or not recorded                 |
+
+---
+
+### Meeting Reports Task
+
+If you need to disable the `get_meeting_reports` task, go to Site administration -> Server -> Scheduled tasks -> 
+Get meeting report from Zoom -> Edit and check the Disabled checkbox to turn off the task.
+
+---
 
 ### Report Synchronization
 

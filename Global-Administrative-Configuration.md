@@ -2,7 +2,7 @@
 
 ### Accessing Global Settings
 
-**Path**: Administration Site > Plugins > Activity modules > Zoom
+**Path**: Administration Site > Plugins > Activity modules > Zoom meeting
 
 ### Critical Settings
 
