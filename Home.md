@@ -16,7 +16,8 @@ The Zoom plugin for Moodle provides robust integration between Moodle and Zoom f
 - **Extensible**: Well-designed hooks and events for customization
 - **Standards-compliant**: Uses OAuth 2.0, follows Moodle patterns
 
-For contributors and developers: Follow OOP patterns, use namespaces (classes/), implement events for hooks, and maintain backward compatibility.
+For contributors and developers: Follow OOP patterns, use namespaces (classes/), implement events for hooks, and 
+maintain backward compatibility.
 
 ---
 
